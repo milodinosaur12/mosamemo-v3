@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# local prototype script
+/app/scripts.js
+
 # production
 /build
 

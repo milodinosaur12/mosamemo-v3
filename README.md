@@ -16,6 +16,22 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Tree walk prototype
+
+The home page contains the Mosa Memo tree-walk prototype. It lets you choose
+the currently unlocked birch family, view nearby sample trees, start a walk,
+and track stops while reading short identification notes. It uses Mapbox GL JS
+for the live map, NYC tree tiles, and walking directions. You can optionally
+use browser location to check the sample locations against your position.
+
+The stop coordinates and tree details remain sample data, not live inventory.
+The Mapbox map displays the configured NYC tree tileset and routes between the
+sample stops.
+
+Set `NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN` in `.env.local` before starting the app.
+Use a public Mapbox token restricted to the required origins and APIs; the
+browser needs this token to load map tiles and request walking directions.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
